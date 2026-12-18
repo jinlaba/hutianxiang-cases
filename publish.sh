@@ -79,7 +79,7 @@ echo "[3/4] 推送到 GitHub main 分支"
 PUSH_URL="https://x-access-token:${GH_TOKEN}@github.com/${OWNER}/${REPO_NAME}.git"
 env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY \
   git -c credential.helper= -c http.extraheader= "${GIT_PROXY[@]}" \
-  push -u "$PUSH_URL" main
+  push "$PUSH_URL" main
 
 echo "[4/4] 开启 GitHub Pages (main / root)"
 env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY \
