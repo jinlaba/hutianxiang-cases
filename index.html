@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>胡天祥 · 财务管理与业财融合精选案例合集（脱敏版）</title>
+<meta name="description" content="胡天祥 12年财务全盘管理与业财融合精选案例合集（脱敏版）：覆盖资金风控、电商SKU真实利润、多主体凭证自动化与统计归因、全面预算与内控合规、30家母子公司合并与投前尽调排雷。">
+<style>
+:root{
+  --ink:#1e293b;
+  --ink2:#334155;
+  --navy:#16294a;
+  --navy2:#1f3a66;
+  --navy3:#0f1f3a;
+  --accent:#c8a25a;
+  --accent-dark:#a67c32;
+  --soft:#f7f1e3;
+  --teal:#0f766e;
+  --teal-soft:#ecfdf5;
+  --red:#b91c1c;
+  --red-soft:#fef2f2;
+  --line:#e2e8f0;
+  --muted:#64748b;
+  --bg:#eef1f6;
+  --card:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1020px;margin:28px auto 48px;padding:0 16px}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,var(--navy3) 0%,var(--navy) 55%,var(--navy2) 100%);
+  color:#fff;
+  border-radius:18px 18px 0 0;
+  padding:38px 42px 28px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:'';position:absolute;right:-60px;top:-60px;width:260px;height:260px;
+  background:radial-gradient(circle,rgba(200,162,90,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;position:relative;z-index:1}
+.hero h1{font-size:32px;font-weight:800;letter-spacing:1.5px;line-height:1.25}
+.hero .sub{font-size:15px;color:#ecd7aa;font-weight:600;margin-top:8px;letter-spacing:.3px}
+.hero .tagline{margin-top:10px;font-size:13.5px;color:rgba(255,255,255,.86);max-width:720px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:8px 14px;border-radius:8px;font-size:13px;font-weight:700;
+  text-decoration:none;cursor:pointer;border:1px solid transparent;transition:.18s;
+}
+.btn-gold{background:var(--accent);color:var(--navy3)}
+.btn-gold:hover{background:#d7b46d}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-meta{
+  margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:rgba(255,255,255,.9);
+  position:relative;z-index:1;
+}
+.hero-meta a{color:#ecd7aa;text-decoration:none;border-bottom:1px dashed rgba(236,215,170,.5)}
+
+/* Filter / Perspective Bar */
+.toolbar{
+  background:var(--navy3);
+  padding:0 24px;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+  position:sticky;top:0;z-index:30;
+  box-shadow:0 4px 16px rgba(15,31,58,.18);
+}
+.tabs{display:flex;gap:4px;overflow-x:auto}
+.tab{
+  padding:13px 16px;color:#9fb0c8;font-size:14px;font-weight:700;
+  cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;transition:.18s;
+  background:none;border-top:none;border-left:none;border-right:none;font-family:inherit;
+}
+.tab:hover{color:#fff}
+.tab.on{color:#fff;border-bottom-color:var(--accent);background:rgba(255,255,255,.06)}
+.quick-links{display:flex;gap:6px;padding:8px 0;flex-wrap:wrap}
+.qpill{
+  font-size:12px;color:#cbd5e1;text-decoration:none;
+  padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.08);
+  transition:.15s;white-space:nowrap;
+}
+.qpill:hover{background:var(--accent);color:var(--navy3);font-weight:700}
+
+/* Main container */
+.main{
+  background:var(--card);
+  border-radius:0 0 18px 18px;
+  padding:34px 40px 44px;
+  box-shadow:0 12px 40px rgba(20,30,50,.08);
+}
+
+/* KPI Ribbon */
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.kpi{
+  border:1px solid var(--line);border-top:3px solid var(--accent);
+  border-radius:10px;padding:14px 14px 12px;background:#fcfdff;
+}
+.kpi .val{font-size:19px;font-weight:800;color:var(--navy);letter-spacing:.2px;line-height:1.25;white-space:nowrap}
+.kpi .lbl{font-size:12.5px;font-weight:700;color:var(--ink2);margin-top:4px}
+.kpi .desc{font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+.disclaimer{
+  font-size:12px;color:var(--muted);background:#f8fafc;border:1px solid var(--line);
+  border-left:3px solid var(--navy2);border-radius:8px;padding:10px 14px;margin-bottom:28px;
+}
+
+/* Section Title */
+.sec-title{
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;
+  border-left:5px solid var(--accent);padding-left:12px;margin:28px 0 14px;
+}
+.sec-title h2{font-size:20px;font-weight:800;color:var(--navy);letter-spacing:.4px}
+.sec-title span{font-size:12.5px;color:var(--muted)}
+
+/* Matrix Table */
+.matrix-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin-bottom:32px}
+table.matrix{width:100%;border-collapse:collapse;font-size:13.5px}
+table.matrix th{
+  background:#f1f5f9;color:var(--navy);font-weight:700;text-align:left;
+  padding:11px 12px;border-bottom:2px solid var(--line);white-space:nowrap;
+}
+table.matrix td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+table.matrix td:first-child{white-space:nowrap}
+table.matrix tr:last-child td{border-bottom:none}
+table.matrix tbody tr{cursor:pointer;transition:.14s}
+table.matrix tbody tr:hover{background:#f8fafc}
+.badge{
+  display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;
+  border-radius:999px;white-space:nowrap;margin:1px 2px 1px 0;
+}
+.b-navy{background:#e8eef7;color:var(--navy)}
+.b-gold{background:var(--soft);color:var(--accent-dark)}
+.b-teal{background:var(--teal-soft);color:var(--teal)}
+
+/* Case Card */
+.case{
+  border:1px solid var(--line);border-radius:14px;margin-bottom:30px;overflow:hidden;
+  background:#fff;box-shadow:0 4px 18px rgba(15,23,42,.04);
+  scroll-margin-top:68px;
+}
+.case.dimmed{display:none}
+.case-head{
+  background:linear-gradient(90deg,#f8fafc 0%,#f1f5f9 100%);
+  border-bottom:1px solid var(--line);padding:20px 24px 16px;
+}
+.case-kicker{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.case-num{
+  font-size:12px;font-weight:800;letter-spacing:1px;color:#fff;
+  background:var(--navy);padding:3px 10px;border-radius:6px;
+}
+.case-title{font-size:20px;font-weight:800;color:var(--navy);line-height:1.35}
+.case-meta{
+  margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--ink2);
+}
+.case-meta b{color:var(--navy)}
+.case-proof{
+  margin-top:10px;padding:9px 12px;border-radius:8px;
+  background:var(--soft);border-left:3px solid var(--accent);
+  font-size:13px;color:#5c4518;font-weight:600;
+}
+.boundary-bar{
+  margin-top:10px;padding:9px 12px;border-radius:8px;
+  background:#eef2ff;border-left:3px solid var(--navy2);
+  font-size:12.5px;color:var(--navy);
+}
+
+.case-body{padding:22px 24px 24px}
+
+/* Visual Panels inside cases */
+.viz-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.viz-box{
+  border:1px solid var(--line);border-radius:10px;padding:15px 16px;background:#fcfdff;
+}
+.viz-box.full{grid-column:1 / -1}
+.viz-title{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.viz-title small{font-size:11.5px;font-weight:500;color:var(--muted)}
+
+/* Horizontal bars */
+.hbar-list{display:grid;gap:8px}
+.hbar-item{display:grid;grid-template-columns:126px 1fr 68px;align-items:center;gap:10px;font-size:12.5px}
+.hbar-item.wide{grid-template-columns:140px 1fr 78px}
+.hbar-lbl{color:var(--ink2);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbar-track{height:12px;background:#e2e8f0;border-radius:999px;overflow:hidden}
+.hbar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--navy2),var(--navy))}
+.hbar-fill.gold{background:linear-gradient(90deg,#d4ab5c,#b68934)}
+.hbar-fill.teal{background:linear-gradient(90deg,#14b8a6,#0f766e)}
+.hbar-fill.muted{background:#94a3b8}
+.hbar-val{text-align:right;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
+.viz-note{margin-top:9px;font-size:12px;color:var(--muted);line-height:1.5}
+.viz-note strong{color:var(--navy)}
+
+/* Profit Chain / Flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:stretch}
+.flow-step{
+  border:1px solid var(--line);border-top:3px solid var(--navy2);border-radius:8px;
+  padding:11px 12px;background:#fff;position:relative;
+}
+.flow-step.hi{border-top-color:var(--accent);background:#fffdf7}
+.flow-step .fs-t{font-size:12.5px;font-weight:800;color:var(--navy)}
+.flow-step .fs-f{font-size:12px;color:var(--ink2);margin-top:4px;line-height:1.45}
+.flow-step .fs-tag{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;color:var(--teal);background:var(--teal-soft);padding:1px 6px;border-radius:4px}
+
+/* Stat compare strip */
+.mini-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.mini-cards.four{grid-template-columns:repeat(4,1fr)}
+.mcard{
+  border:1px solid var(--line);border-radius:8px;padding:11px 12px;background:#fff;
+}
+.mcard .mv{font-size:18px;font-weight:800;color:var(--navy);line-height:1.2}
+.mcard .mv.teal{color:var(--teal)}
+.mcard .mv.gold{color:var(--accent-dark)}
+.mcard .ml{font-size:12px;font-weight:700;color:var(--ink2);margin-top:3px}
+.mcard .md{font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+
+/* Demo CTA banner */
+.demo-bar{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+  background:linear-gradient(90deg,#f0f9ff,#f8fafc);border:1px solid #cbd5e1;
+  border-left:4px solid var(--teal);border-radius:9px;padding:12px 16px;margin-top:14px;
+}
+.demo-bar b{color:var(--navy);font-size:13.5px}
+.demo-bar p{font-size:12px;color:var(--muted);margin-top:2px}
+.demo-link{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:7px 13px;border-radius:7px;background:var(--navy);color:#fff;
+  font-size:12.5px;font-weight:700;text-decoration:none;white-space:nowrap;
+}
+.demo-link:hover{background:var(--navy2)}
+
+/* 5-step STAR-X Grid */
+.steps{display:grid;gap:12px}
+.step{
+  display:grid;grid-template-columns:108px 1fr;gap:14px;
+  padding:13px 15px;border-radius:10px;border:1px solid #edf2f7;background:#fafbfd;
+}
+.step-tag{
+  font-size:12.5px;font-weight:800;color:var(--navy);
+  display:flex;flex-direction:column;gap:2px;
+}
+.step-tag span{font-size:11px;font-weight:600;color:var(--accent-dark);letter-spacing:.3px}
+.step-content{font-size:14px;color:var(--ink2)}
+.step-content p{margin-bottom:6px}
+.step-content p:last-child{margin-bottom:0}
+.step-content ul{list-style:none;margin-top:4px}
+.step-content li{position:relative;padding-left:15px;margin-bottom:5px}
+.step-content li:last-child{margin-bottom:0}
+.step-content li::before{
+  content:'';position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--accent);
+}
+.step.verify{background:#f4fbf8;border-color:#c6ece0}
+.step.verify .step-tag{color:var(--teal)}
+.num{color:var(--navy);font-weight:800}
+.num-teal{color:var(--teal);font-weight:800}
+
+/* Bonus Card */
+.bonus-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px}
+.bonus-card{
+  border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:12px;
+  padding:18px 20px;background:#fcfdff;
+}
+.bonus-card h3{font-size:16px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.bonus-card .bmeta{font-size:12px;color:var(--accent-dark);font-weight:700;margin-bottom:10px}
+.bonus-card p{font-size:13.5px;color:var(--ink2);line-height:1.65}
+
+/* Online works footer block */
+.works-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.work-card{
+  border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fcfdff;
+  display:flex;flex-direction:column;justify-content:space-between;gap:10px;
+}
+.work-card h4{font-size:15px;font-weight:800;color:var(--navy)}
+.work-card p{font-size:13px;color:var(--muted);line-height:1.55}
+.work-card a{font-size:13px;color:var(--navy2);font-weight:700;text-decoration:none;word-break:break-all}
+.work-card a:hover{text-decoration:underline}
+
+.foot{
+  text-align:center;padding:20px 12px 0;font-size:12.5px;color:var(--muted);line-height:1.7;
+}
+
+@media screen and (max-width:780px){
+  .wrap{margin:0;padding:0}
+  .hero{border-radius:0;padding:26px 18px 22px}
+  .hero h1{font-size:24px}
+  .toolbar{padding:0 12px}
+  .main{border-radius:0;padding:22px 16px 32px}
+  .kpi-grid{grid-template-columns:repeat(2,1fr)}
+  .viz-row,.bonus-grid,.works-grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .mini-cards,.mini-cards.four{grid-template-columns:repeat(2,1fr)}
+  .step{grid-template-columns:1fr;gap:6px}
+  .case-head,.case-body{padding:16px}
+  .hbar-item,.hbar-item.wide{grid-template-columns:105px 1fr 64px}
+}
+@media print{
+  @page{size:A4;margin:9mm 10mm}
+  body{background:#fff;font-size:11.5px;line-height:1.48}
+  .wrap{margin:0;padding:0;max-width:100%}
+  .toolbar,.hero-actions{display:none!important}
+  .hero{border-radius:8px;padding:18px 22px 14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero h1{font-size:22px}
+  .hero .sub{font-size:12.5px;margin-top:4px}
+  .hero .tagline{font-size:11.5px;margin-top:5px}
+  .hero-meta{margin-top:10px;padding-top:8px;font-size:11px}
+  .main{box-shadow:none;padding:14px 2px 0}
+  .kpi-grid{grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+  .kpi{padding:9px 10px 8px}
+  .kpi .val{font-size:14.5px}
+  .kpi .lbl{font-size:11px}
+  .kpi .desc{font-size:10px}
+  .disclaimer{font-size:10.5px;padding:7px 10px;margin-bottom:14px}
+  .sec-title{margin:14px 0 8px}
+  .sec-title h2{font-size:15px}
+  .matrix-wrap{margin-bottom:14px}
+  table.matrix{font-size:11px}
+  table.matrix th,table.matrix td{padding:7px 8px}
+  .cases-start{page-break-before:always;margin-top:0}
+  .case{break-inside:auto;box-shadow:none;margin-bottom:10px;border-radius:8px}
+  .case + .case{page-break-before:always}
+  .case.dimmed{display:block!important}
+  .case-head{padding:12px 15px 10px}
+  .case-title{font-size:15.5px}
+  .case-meta{font-size:11px;margin-top:5px}
+  .case-proof,.boundary-bar{font-size:11px;padding:6px 10px;margin-top:6px}
+  .case-body{padding:12px 15px 14px}
+  .viz-row{gap:8px;margin-bottom:10px}
+  .viz-box{padding:10px 11px}
+  .viz-title{font-size:11.5px;margin-bottom:6px}
+  .hbar-list{gap:5px}
+  .hbar-item{grid-template-columns:98px 1fr 78px;font-size:10.5px}
+  .hbar-track{height:9px}
+  .viz-note{font-size:10px;margin-top:5px}
+  .flow{gap:6px}
+  .flow-step{padding:7px 8px}
+  .flow-step .fs-t{font-size:11px}
+  .flow-step .fs-f{font-size:10px}
+  .mini-cards,.mini-cards.four{gap:7px;margin-top:6px}
+  .mcard{padding:8px 9px}
+  .mcard .mv{font-size:14px}
+  .mcard .ml{font-size:10.5px}
+  .mcard .md{font-size:9.8px}
+  .demo-bar{padding:8px 11px;margin-top:8px}
+  .demo-bar b{font-size:11.5px}
+  .demo-bar p{font-size:10px}
+  .steps{gap:7px}
+  .step{grid-template-columns:84px 1fr;gap:10px;padding:8px 10px}
+  .step-tag{font-size:11px}
+  .step-tag span{font-size:9.5px}
+  .step-content{font-size:11.2px;line-height:1.48}
+  .step-content li{margin-bottom:3px}
+  .step-content li::before{top:7px;width:4px;height:4px}
+  #bonus{page-break-before:always}
+  .step,.viz-box,.bonus-card,.work-card{break-inside:avoid}
+  .hbar-fill,.case-num,.badge,.hero,.step.verify,.case-proof,.boundary-bar,.demo-link{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <div>
+        <h1>胡天祥 · 财务管理与业财融合精选案例合集</h1>
+        <div class="sub">12 年财务全盘管理 ｜ CMA · 中级会计师 · CPA 专业阶段过 4 科 ｜ 脱敏实战作品集</div>
+        <div class="tagline">案例不在多，而在每一篇都能经得起原始明细核验与逐层追问——把散乱账务做成自转体系，把财务数据转化为事前测算、业务改动作与可核实净收益。</div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="https://jinlaba.github.io/hutianxiang-resume/" target="_blank">查看在线简历</a>
+        <button class="btn btn-ghost" onclick="window.print()">导出 PDF / 打印</button>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <span>📱 15674857125</span>
+      <span>✉️ 894102027@qq.com</span>
+      <span>📍 长沙（随时到岗）</span>
+      <span>🔗 互动看板：<a href="https://jinlaba.github.io/Baotao-Profit-Demo/" target="_blank">食品电商盈利看板</a> ｜ <a href="https://jinlaba.github.io/dingding-house-demo/" target="_blank">房产租赁经营看板</a></span>
+    </div>
+  </header>
+
+  <nav class="toolbar" aria-label="视角筛选与导航">
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-filter="all" onclick="setFilter('all',this)">全景精选（4案+1补证）</button>
+      <button class="tab" data-filter="mgr" onclick="setFilter('mgr',this)">财务经理 / 负责人视角</button>
+      <button class="tab" data-filter="bp" onclick="setFilter('bp',this)">财务BP / 经营BP视角</button>
+    </div>
+    <div class="quick-links">
+      <a class="qpill" href="#case-1">案例一·资金与盈利</a>
+      <a class="qpill" href="#case-2">案例二·电商SKU利润</a>
+      <a class="qpill" href="#case-3">案例三·自动化与归因</a>
+      <a class="qpill" href="#case-4">案例四·预算内控税筹</a>
+      <a class="qpill" href="#bonus">合并与尽调补证</a>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- 6 KPI Summary Ribbon -->
+    <section class="kpi-grid" aria-label="核心成果摘要">
+      <div class="kpi">
+        <div class="val">1568 万 → 623 万</div>
+        <div class="lbl">应收账款压降 945 万（−60%）</div>
+        <div class="desc">剔除收入下滑，同口径同比在收入上涨前提下仍压降约 30%（400万+）</div>
+      </div>
+      <div class="kpi">
+        <div class="val">单柜 −7% · 省 150万+</div>
+        <div class="lbl">可整柜清关柜型专线降本</div>
+        <div class="desc">单柜综合成本 41 万→37 万（年约 50 柜累计省 150–200 万），折算整体毛利率 +约 1.2pt</div>
+      </div>
+      <div class="kpi">
+        <div class="val">18 人天 → 1 人 1 天</div>
+        <div class="lbl">6 万条/月流水凭证自动化</div>
+        <div class="desc">Python+SQL 清洗勾稽，异常打标 &lt;1%（约 500 条），人工微调仅 5–10 条</div>
+      </div>
+      <div class="kpi">
+        <div class="val">6,652 套 · 2,753 套</div>
+        <div class="lbl">空置归因与全周期利润穿透</div>
+        <div class="desc">清洗噪声样本还原真实空置率 3.95%，识别违约利润占比 28.4% 与资金 ROI 差异</div>
+      </div>
+      <div class="kpi">
+        <div class="val">9 平台 · 812 SKU</div>
+        <div class="lbl">电商 6.3 万行全量明细建模</div>
+        <div class="desc">完整自然年净收入 1180 万（发货−退款），严守推广/佣金进销售费用准则</div>
+      </div>
+      <div class="kpi">
+        <div class="val">85→42 天 · 30 家合并</div>
+        <div class="lbl">存货减半与集团合并提速</div>
+        <div class="desc">SKU 精简降存货周转；30 家母子公司合并 1 月→常态 1 周/最快 3 天</div>
+      </div>
+    </section>
+
+    <div class="disclaimer">
+      <strong>保密与口径声明：</strong>本合集所有案例均为本人亲自主导或核心负责的真实经历。为恪守商业保密与授权边界，涉及企业名称、客户及门店明细、内部定价阈值及具体商圈名称均已作脱敏处理；所有百分比均附清晰分母与定义，严格区分“公司整体口径”与“本人直接负责范围”。每个案例统一采用<strong>「目标 → 关键判断 → 本人动作 → 纠偏与风控 → 投入、结果核实与持续承接」</strong>五段式结构。
+    </div>
+
+    <!-- Capability Matrix -->
+    <div class="sec-title">
+      <h2>一、能力覆盖全景矩阵</h2>
+      <span>点击任意行直达对应案例详情</span>
+    </div>
+    <div class="matrix-wrap">
+      <table class="matrix">
+        <thead>
+          <tr>
+            <th>编号</th>
+            <th>脱敏案例主题</th>
+            <th>本人角色与边界</th>
+            <th>核心证明维度</th>
+            <th>重点证明档位</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr onclick="jumpTo('case-1')">
+            <td><strong>案例一</strong></td>
+            <td><strong>跨境物流供应链：应收压降与专线盈利重塑</strong></td>
+            <td>财务经理（带 5 人团队：应收 2 + 应付 3）</td>
+            <td>资金风控 · 边际贡献模型 · 跨部门改制度 · 团队重建</td>
+            <td><span class="badge b-navy">财务经理</span><span class="badge b-gold">经营BP</span></td>
+          </tr>
+          <tr onclick="jumpTo('case-2')">
+            <td><strong>案例二</strong></td>
+            <td><strong>多平台食品电商：0→1 体系与 SKU 真实利润模型</strong></td>
+            <td>财务负责人（持股 10% 小股东，钱账分管）</td>
+            <td>多平台多 SKU 核算 · 推广 ROI · 钱账分离 · 交互看板</td>
+            <td><span class="badge b-gold">电商财务BP</span><span class="badge b-navy">财务主管</span></td>
+          </tr>
+          <tr onclick="jumpTo('case-3')">
+            <td><strong>案例三</strong></td>
+            <td><strong>连锁房产托管：高频凭证自动化与深度经营归因</strong></td>
+            <td>财务BP 兼总账（51 单元 / 15 主体负责 <strong>4→8 家</strong>，另 7 家他岗负责）</td>
+            <td>6 万凭证自动化 · 统计归因 (r²/Eta²) · 全周期 ROI · 预警雷达</td>
+            <td><span class="badge b-navy">财务经理·数字化</span><span class="badge b-gold">经营BP</span></td>
+          </tr>
+          <tr onclick="jumpTo('case-4')">
+            <td><strong>案例四</strong></td>
+            <td><strong>新能源科技企业：0→1 全面预算、内控、税筹与降本</strong></td>
+            <td>财务经理（带 3 人团队：会计 / 出纳 / 仓管）</td>
+            <td>全面预算 · ISO9001 内控 · SKU 降存货 · 委外核价 · 合规税筹</td>
+            <td><span class="badge b-navy">财务经理·全盘</span></td>
+          </tr>
+          <tr onclick="jumpTo('bonus')">
+            <td><strong>补证卡</strong></td>
+            <td><strong>资产管理集团：30 家合并提速与投前尽调排雷</strong></td>
+            <td>财务主管（带 2 名会计）</td>
+            <td>复杂多主体合并标准化 · 资金流水穿透风控 · 融资支撑</td>
+            <td><span class="badge b-teal">集团合并与风控</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sec-title cases-start">
+      <h2>二、精选主案例详述（五段式实证结构）</h2>
+      <span>兼顾全盘管控深度与一线业务穿透力</span>
+    </div>
+
+    <!-- ==================== CASE 1 ==================== -->
+    <article class="case" id="case-1" data-roles="all mgr bp">
+      <div class="case-head">
+        <div class="case-kicker">
+          <span class="case-num">CASE 01 · 一案双证（财务经理 + 经营BP）</span>
+          <div>
+            <span class="badge b-navy">资金与应收风控</span>
+            <span class="badge b-gold">贡献边际盈利模型</span>
+            <span class="badge b-teal">5 人团队重建</span>
+          </div>
+        </div>
+        <h3 class="case-title">跨境物流供应链：应收压降与专线盈利重塑</h3>
+        <div class="case-meta">
+          <span><b>脱敏主体：</b>某跨境物流供应链公司（卡航 / 海运 / 空运多专线）</span>
+          <span><b>本人角色：</b>财务经理（带 5 人核算团队：应收 2 + 应付 3）</span>
+        </div>
+        <div class="case-proof">证明价值：既能重建团队管稳全盘资金与账期风控，又能下钻单柜明细推动业务改报价、改清关、改派送，并以同口径严格核验净收益。</div>
+      </div>
+      <div class="case-body">
+        <div class="viz-row">
+          <div class="viz-box">
+            <div class="viz-title">应收账款压降核验（剔除外部规模干扰）<small>单位：万元</small></div>
+            <div class="hbar-list">
+              <div class="hbar-item">
+                <span class="hbar-lbl">期初全部应收</span>
+                <div class="hbar-track"><div class="hbar-fill muted" style="width:100%"></div></div>
+                <span class="hbar-val">1,568 万</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">年末应收余额</span>
+                <div class="hbar-track"><div class="hbar-fill teal" style="width:39.7%"></div></div>
+                <span class="hbar-val">623 万</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">账面总压降</span>
+                <div class="hbar-track"><div class="hbar-fill gold" style="width:60.3%"></div></div>
+                <span class="hbar-val">−945 万 (−60%)</span>
+              </div>
+            </div>
+            <div class="viz-note"><strong>同口径核实：</strong>期初超合同账期逾期率 <strong>69%</strong>（按金额口径）。剔除 2024.10 后通道收缩影响，<strong>2025.10 对比 2024.10（收入同比上涨前提下）应收仍降 400 万+、降幅约 30%</strong>。</div>
+          </div>
+          <div class="viz-box">
+            <div class="viz-title">可整柜清关柜型 · 单柜综合成本优化<small>严守分母边界</small></div>
+            <div class="hbar-list">
+              <div class="hbar-item">
+                <span class="hbar-lbl">优化前单柜成本</span>
+                <div class="hbar-track"><div class="hbar-fill muted" style="width:100%"></div></div>
+                <span class="hbar-val">~41 万/柜</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">优化后单柜成本</span>
+                <div class="hbar-track"><div class="hbar-fill" style="width:90.2%"></div></div>
+                <span class="hbar-val">~37 万/柜</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">单柜降本幅度</span>
+                <div class="hbar-track"><div class="hbar-fill gold" style="width:35%"></div></div>
+                <span class="hbar-val">约 −7%</span>
+              </div>
+            </div>
+            <div class="viz-note"><strong>绝对额与整体折算：</strong>每柜省 <strong>3–4 万</strong> × 全年约 <strong>50 个整柜</strong> = 累计降本 <strong>150–200 万</strong>；因非全柜型可直派，按整体口径审慎估算<strong>整体毛利率 +约 1.2pt</strong>。</div>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-tag">01 目标<span>TARGET</span></div>
+            <div class="step-content">
+              <p>入职时面对三大痛点：① 期初全部应收高达 <span class="num">1568 万元</span>（按金额口径逾期率 <span class="num">69%</span>），业务冲量不顾回款；② 卡航/海运/空运专线成本靠人工填表更新滞后，看不清哪类专线与柜型真亏损；③ 5 人应收应付团队流动大、口径不统一。</p>
+              <p><strong>核心目标：</strong>半年内建立信用与回款闭环压降风险应收；重构专线盈利模型定位真亏损动因并推动落地降本；重建 5 人团队交付标准。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">02 关键判断<span>DIAGNOSIS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>应收失控的根因在机制不在催收：</strong>无事前信用额度、超期照常发货、业务考核不挂钩回款，财务单边催收永远治标不治本。</li>
+                <li><strong>看平均毛利会掩盖结构性失血：</strong>必须引入「贡献边际」下钻至单柜、单项目成本动因——查原始明细发现，亏损核心卡在<strong>清关结算方式粗放 + 尾程单件拆柜派送费用过高</strong>。</li>
+                <li><strong>团队稳交付先定规则再补人：</strong>把对账、复核与结账排期制度化，杜绝口径只装在个人脑子里。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">03 本人动作<span>ACTIONS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>资金风控闭环：</strong>建立 <strong>5 维度客户信用评级模型</strong>（合作年限、订单量、历史回款、行业、担保）划分 A/B/C/D 分级账期与额度；落地 30/60/90 天分级催收 SOP 与<strong>超额超期审批拦截</strong>；推动<strong>账期回款率进入业务团队 KPI 考核</strong>，按月输出分团队货量/方数/利润与回款报表。</li>
+                <li><strong>盈利模型与前移管控：</strong>重构自动化专线利润模型拆至单柜动因，建立<strong>报价接单前利润预估机制</strong>；拿单柜明细推动业务与操作端落地两项改造——<strong>优化清关结算方式</strong> + 符合条件的柜型<strong>由单件派送改为整柜直派</strong>。</li>
+                <li><strong>团队重建：</strong>针对 5 人编制（应收 2 + 应付 3）重新招聘并带教核心岗位，固化分工、双人复核与月结排期。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">04 纠偏与风控<span>CORRECTION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>化解业务抵触：</strong>初期业务担心信用拦截影响接单。纠偏策略是“先算业务的账”——逐团队拉出逾期垫资与真实利润对比，证明劣质单在拖累团队净贡献；同时规则全员一致，并给出“现结折扣 / 分批结算”谈判替代工具。</li>
+                <li><strong>严守履约边界：</strong>整柜直派绝不“一刀切”，明确仅限<strong>可整柜清关且客户履约条件匹配</strong>的柜型执行，防止为省运费伤害必须拆柜客户的时效与客诉率。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step verify">
+            <div class="step-tag">05 核实与承接<span>VERIFICATION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>投入与净收益核实：</strong>依托既有团队与规则重构落地，无大额外部软件投入。应收账面压降 <span class="num-teal">945 万元（−60%）</span>，主动剔除收入下滑干扰后<strong>同口径同比（收入上涨期）仍降 400 万+（约 −30%）</strong>；整柜降本精准限定于可整柜清关柜型（单柜 −7%，年省 150–200 万，整体折算毛利 +约 1.2pt），严防夸大与重复计入。</li>
+                <li><strong>接手与持续性：</strong>到岗后重建培养的应收应付骨干完整承接了信用评级、对账复核与月结排期体系；本人离职后，核心人员仍按原套机制独立运转，<strong>人走体系未散</strong>。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== CASE 2 ==================== -->
+    <article class="case" id="case-2" data-roles="all bp mgr">
+      <div class="case-head">
+        <div class="case-kicker">
+          <span class="case-num">CASE 02 · 电商全链路直击（财务BP + 财务主管）</span>
+          <div>
+            <span class="badge b-gold">多平台多 SKU</span>
+            <span class="badge b-navy">真实利润核算</span>
+            <span class="badge b-teal">钱账分管内控</span>
+          </div>
+        </div>
+        <h3 class="case-title">多平台食品电商：0→1 财务体系与 SKU 级真实利润模型</h3>
+        <div class="case-meta">
+          <span><b>脱敏主体：</b>某多平台食品电商项目（9 个平台 / 812 个商品 / 6.3 万行全量明细）</span>
+          <span><b>本人角色：</b>财务负责人（持股 10% 小股东，钱账分管：对方管出纳与 U 盾收付，本人管记账核算、报表分析与付款审批）</span>
+        </div>
+        <div class="case-proof">证明价值：完整操盘多店、多平台、多 SKU 高周转电商账务与平台对账，用严守会计准则的单位经济模型算清“真利润”与推广 ROI，并沉淀交互式看板。</div>
+      </div>
+      <div class="case-body">
+        <div class="viz-box full" style="margin-bottom:20px">
+          <div class="viz-title">电商 SKU 级真实利润四层核算链路（全量 6.3 万行 SKU-日级建模，非抽样）<small>2023 自然年净收入 1,180 万元</small></div>
+          <div class="flow">
+            <div class="flow-step">
+              <div class="fs-t">① 净收入确认</div>
+              <div class="fs-f">发货金额 − 退款金额（区分下单与发货时间差；剔除补单收入）</div>
+              <span class="fs-tag">准则红线：不扣推广与佣金</span>
+            </div>
+            <div class="flow-step">
+              <div class="fs-t">② 商品毛利</div>
+              <div class="fs-f">发货收入 − 商品采购成本 − 快递履约费用</div>
+              <span class="fs-tag">直接成本精准归到 SKU</span>
+            </div>
+            <div class="flow-step hi">
+              <div class="fs-t">③ 边际贡献（决策核心）</div>
+              <div class="fs-f">毛利 − 平台佣金/服务费 − 推广投放费</div>
+              <span class="fs-tag">定位“卖一单亏一单”</span>
+            </div>
+            <div class="flow-step">
+              <div class="fs-t">④ 真实净利润</div>
+              <div class="fs-f">边际贡献 − 分摊费用（共用费用按动因单列，绝不按收入硬摊）</div>
+              <span class="fs-tag">财务实账闭环复核</span>
+            </div>
+          </div>
+          <div class="demo-bar">
+            <div>
+              <b>在线可交互脱敏作品：多平台食品电商盈利分析看板（日报 702 天 / 月报 24 个月）</b>
+              <p>内置利润归因瀑布、单品盈亏平衡、推广费 &amp; 补单占比监控、店铺与运营负责人净利润下钻。</p>
+            </div>
+            <a class="demo-link" href="https://jinlaba.github.io/Baotao-Profit-Demo/" target="_blank">打开交互式看板 ↗</a>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-tag">01 目标<span>TARGET</span></div>
+            <div class="step-content">
+              <p>业务从 0 起步迅速铺开至 <span class="num">9 个电商平台、812 个商品</span>，平台账期、佣金、扣点、推广投放、退款与补单规则各异。早期只看平台 GMV 与银行流水，既算不清单品真实盈亏，也存在资金与账务混同风险。</p>
+              <p><strong>核心目标：</strong>从 0 到 1 建立钱账分离的内控与全平台对账体系，搭出覆盖销售、库存、推广、成本、利润的 SKU 级分析框架与可复用日报/月报工具。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">02 关键判断<span>DIAGNOSIS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>只看 GMV 排名必然误判：</strong>下钻 9 平台原始明细后发现，部分高 GMV 平台/链接扣除佣金、快递与高额推广后单笔边际贡献为负，放量等于放大亏损。</li>
+                <li><strong>严守收入与费用准则边界：</strong>净收入是发货扣退款的真实成交净额，推广费与平台佣金必须归入<strong>销售费用</strong>单独审视，绝不冲减收入掩盖获客成本率。</li>
+                <li><strong>后台共用费用不可按收入硬摊：</strong>直接成本直接归属单品，共用费用按动因归集或单列，防止好品被分摊成假亏品。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">03 本人动作<span>ACTIONS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>钱账分管与 9 平台对账闭环：</strong>建立“出纳持 U 盾执行收付 + 财务负责人做总账核算与付款审批”的制衡内控；梳理 9 个平台账期、佣金、服务费、退款及结算差异规则，打通“订单→发货→退款→待结算→回款”对账链路。</li>
+                <li><strong>全量 SKU-日级建模：</strong>归集 <span class="num">6.3 万行</span>全量明细（无抽样），固化四层利润链路，输出运营执行视角的<strong>电商日报模板</strong>（单品/店铺净利排名、流量漏斗、退款率预警）与管理视角的<strong>月报模板</strong>（利润变动瀑布、推广与补单占比专项复盘）。</li>
+                <li><strong>工具沉淀：</strong>用 Python 自动化加工脱敏数据，沉淀交互式 Web 盈利看板，实现跨日期/平台/商品的即时穿透。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">04 纠偏与风控<span>CORRECTION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>时间差与退款滞后纠偏：</strong>针对下单、发货、结算与售后退款跨期错配，模型明确标注发货收入与订单净收入的时间差——日常运营用估算日级止损，月度全成本利润严格按财务实账与退款调整后口径复核。</li>
+                <li><strong>高退款放量与长尾品纠偏：</strong>建立推广 ROI × 退款率联动预警，及时拦截“高退款仍在烧推广”的失血链接；对商品区分「主力保供 / 引流控本 / 长尾组合或调价 / 淘汰清仓」四格分层，避免粗暴砍长尾误伤店铺权重。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step verify">
+            <div class="step-tag">05 核实与承接<span>VERIFICATION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>投入与结果核实：</strong>依托既有明细、Excel 高级建模与 Python 脚本零外包搭建；完整支撑 2023 自然年实现<strong>净收入 <span class="num-teal">1180 万元</span></strong>（实账发货扣退款口径），9 个平台结算清晰、账实相符、资金收付可追溯。</li>
+                <li><strong>可复用资产：</strong>全套电商日报/月报分析框架、利润归因口径及看板代码已沉淀为标准化工具，可直接迁移复用于拼多多等多店铺低客单大单量矩阵业务（现场可通过在线 Demo 交互验证）。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== CASE 3 ==================== -->
+    <article class="case" id="case-3" data-roles="all mgr bp">
+      <div class="case-head">
+        <div class="case-kicker">
+          <span class="case-num">CASE 03 · 数字化提效 × 深度经营归因（融合真实专题分析成果）</span>
+          <div>
+            <span class="badge b-navy">6 万凭证自动化</span>
+            <span class="badge b-gold">r²/Eta² 统计归因</span>
+            <span class="badge b-teal">全周期真实利润与 ROI</span>
+          </div>
+        </div>
+        <h3 class="case-title">连锁房产托管：高频多主体凭证自动化与深度经营归因专题</h3>
+        <div class="case-meta">
+          <span><b>脱敏主体：</b>某大型连锁房产托管企业（2025 年公司整体营收约 3.5 亿；2026 截至 11 月约 4.6 亿）</span>
+          <span><b>本人角色：</b>财务BP 兼总账核算（无直接下属，独立攻坚 + 跨部门协同）</span>
+        </div>
+        <div class="boundary-bar">
+          <strong>明确职责边界：</strong>公司共 <strong>51 个店铺单元</strong>（分收房端 / 出租端双端口），分属 <strong>15 个独立核算主体</strong>（非一对一映射）。本人入职负责 <strong>4 家主体账务，后续扩至 8 家</strong>；另外 <strong>7 家主体账务一直由其他会计负责</strong>。本人同步负责全公司除计提/结转外的业务流水凭证自动化、多维经营看板及房源空置与盈利专题分析。
+        </div>
+      </div>
+      <div class="case-body">
+        <!-- Visual A & B -->
+        <div class="viz-row">
+          <div class="viz-box">
+            <div class="viz-title">A. 6 万条/月流水凭证自动化与异常分级接管<small>18 人天 → 1 人 1 天</small></div>
+            <div class="hbar-list">
+              <div class="hbar-item">
+                <span class="hbar-lbl">月业务流水凭证</span>
+                <div class="hbar-track"><div class="hbar-fill" style="width:100%"></div></div>
+                <span class="hbar-val">~60,000 条</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">系统自动生成</span>
+                <div class="hbar-track"><div class="hbar-fill teal" style="width:99.1%"></div></div>
+                <span class="hbar-val">&gt;99%</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">自动打标异常</span>
+                <div class="hbar-track"><div class="hbar-fill gold" style="width:12%"></div></div>
+                <span class="hbar-val">~500 条 (&lt;1%)</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">复核后人工微调</span>
+                <div class="hbar-track"><div class="hbar-fill muted" style="width:4%"></div></div>
+                <span class="hbar-val">5–10 条</span>
+              </div>
+            </div>
+            <div class="viz-note"><strong>团队真实提效：</strong>原 6 人×3 天（18 人天）→ 现 1 人 1 天主导；其余同事按系统异常清单复核导入<strong>人均不足 1 小时</strong>；多主体内部往来自动勾稽由 <strong>1–2 天 → 1 小时</strong>；报表出具整体提速 <strong>40%</strong>。</div>
+          </div>
+
+          <div class="viz-box">
+            <div class="viz-title">B. 6,652 套在管房源 · 空置率 6 大因子统计解释力<small>r² / Eta² 实证</small></div>
+            <div class="hbar-list">
+              <div class="hbar-item">
+                <span class="hbar-lbl">#1 价差（剔精装）</span>
+                <div class="hbar-track"><div class="hbar-fill gold" style="width:100%"></div></div>
+                <span class="hbar-val">r² = 3.15%</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">#2 户型结构</span>
+                <div class="hbar-track"><div class="hbar-fill" style="width:94%"></div></div>
+                <span class="hbar-val">Eta² = 2.96%</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">#3 所属商圈</span>
+                <div class="hbar-track"><div class="hbar-fill" style="width:91.7%"></div></div>
+                <span class="hbar-val">Eta² = 2.89%</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">#4 合同月份</span>
+                <div class="hbar-track"><div class="hbar-fill" style="width:88.5%"></div></div>
+                <span class="hbar-val">Eta² = 2.79%</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">#5 合同性质(续签)</span>
+                <div class="hbar-track"><div class="hbar-fill teal" style="width:70.5%"></div></div>
+                <span class="hbar-val">Eta² = 2.22%</span>
+              </div>
+              <div class="hbar-item">
+                <span class="hbar-lbl">#6 房屋类型</span>
+                <div class="hbar-track"><div class="hbar-fill muted" style="width:27.9%"></div></div>
+                <span class="hbar-val">Eta² = 0.88%</span>
+              </div>
+            </div>
+            <div class="viz-note"><strong>先清洗再归因：</strong>从 7,381 条原始记录中剔除 729 套维修期缺失改造房源，真实空置率由失真的 <strong>5.67% 还原至 3.95%</strong>；锁定“价差”与“续签”两大最可控抓手。</div>
+          </div>
+
+          <div class="viz-box full">
+            <div class="viz-title">C. 真实专题深度洞察（已脱敏）：从“数据清洗”直达“资源取舍与三档定价”<small>源自 2026 专题分析实绩</small></div>
+            <div class="mini-cards four">
+              <div class="mcard">
+                <div class="mv gold">22 倍差距</div>
+                <div class="ml">续签 vs 新签空置率</div>
+                <div class="md">续签空置率仅 <strong>0.21%</strong> vs 新签 <strong>4.60%</strong>，而续签仅占 14.8%——直接推动建立按店面追踪的续签率 KPI 与到期前 3 个月沟通机制。</div>
+              </div>
+              <div class="mcard">
+                <div class="mv">约 2.8 倍</div>
+                <div class="ml">亏损定价套空置恶化</div>
+                <div class="md">亏损定价房源空置率达合理价差区间的约 2.8 倍；配套「租金×出租率」敏感性模型，向业务交付<strong>三档定价判据</strong>（具体阈值脱敏）。</div>
+              </div>
+              <div class="mcard">
+                <div class="mv teal">28.4% 占比</div>
+                <div class="ml">2,753 套全周期利润穿透</div>
+                <div class="md">清洗 162 套跨主体污染 + 485 套删流水 + 重分类 805 套后，揭露<strong>一次性违约金占综合利润 28.4%</strong>，帮管理层看清可持续经营利润。</div>
+              </div>
+              <div class="mcard">
+                <div class="mv teal">105%–313%</div>
+                <div class="ml">轻托管资金 ROI 远超重装</div>
+                <div class="md">对比综合利润/装修投入：轻托管模式资金回报率 <strong>105%–313%</strong> vs 重装修模式 <strong>12.9%–37.9%</strong>；同步落地倒挂(553套)/装后空置(1,312套)/租金衰减(2,764套)三大预警。</div>
+              </div>
+            </div>
+            <div class="demo-bar">
+              <div>
+                <b>在线可交互脱敏作品：连锁房产租赁经营分析看板（7,381+ 条在管房源 / 16 类明细）</b>
+                <p>替代人工月度汇总报表，支持按房源类型、区域与单套指标实时筛选与交互下钻。</p>
+              </div>
+              <a class="demo-link" href="https://jinlaba.github.io/dingding-house-demo/" target="_blank">打开交互式看板 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-tag">01 目标<span>TARGET</span></div>
+            <div class="step-content">
+              <p>多业务系统并行（主系统切换 + 装修系统 + 出租/采购系统）下，每月仅业务流水凭证就达 <span class="num">6 万条</span>（不含计提结转），原人工处理耗 18 人天，多主体内部往来核对耗 1–2 天；同时管理层缺实时单套房源看板、缺真实空置驱动力排序与全周期投资回报测算。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">02 关键判断<span>DIAGNOSIS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>规则与口径永远先于代码与结论：</strong>多系统并行的真卡点是字段映射规则与脏数据污染（如 729 套旧改房源虚拉空置率 1.72pt、162 套跨主体流水污染利润）。先立映射规则与样本清洗标准，自动化和分析才不会放大错误。</li>
+                <li><strong>推广自动化绝不碰专业判断：</strong>把重复清洗交给 Python + SQL，把 &lt;1% 特殊异常打标留给财务人员复核，才能做到零抵触、低风险、易接管。</li>
+                <li><strong>资源取舍必须看「真利润 + 资金回报率」：</strong>穿透一次性违约金干扰、对比资金占用效率，才能帮老板把钱投在回报最高的模式上。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">03 本人动作<span>ACTIONS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>多系统口径统一与凭证自动化：</strong>深度参与核心系统切换后的财务侧业务对接，主导搭建「Python + SQL」清洗、分类与勾稽脚本，实现 6 万条流水凭证批量生成与异常自动打标；同步搭建多主体内部往来自动勾稽与差异清单输出。</li>
+                <li><strong>经营看板与事前收房测算：</strong>搭建覆盖 7,381+ 在管房源的多维经营看板；建立<strong>单套房源收房前盈利测算与资金预算</strong>机制，将利润管控前移到收房入口。</li>
+                <li><strong>两大深度专题与三大预警雷达：</strong>独立完成 6,652 套房源空置率 6 因子统计归因（交付 P0/P1/P2 分级行动与三档定价判据）及 2,753 套已到期房源全周期利润与资金 ROI 复盘；落地<strong>租金倒挂（553 套）、装后首租空置（1,312 条）、跨年度租金衰减（2,764 套）</strong>三大半年度经营预警。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">04 纠偏与风控<span>CORRECTION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>严防自动化“黑箱错账”：</strong>主动设安全拦截阈值，每月自动打标约 500 条特殊政策/币制异常行（&lt;1%）交专项复核，二次核对后真正需人工微调的残留差异仅 <strong>5–10 条</strong>（主因“其他类”易错科目），10–20 分钟核平，绝不牺牲账务准确性换速度。</li>
+                <li><strong>分析样本前置审计：</strong>每份专题报告首页强制列明样本剔除规则、重分类数量及口径变化前后对比（如 5.67%→3.95%、805 套误分类重归类），保证每一条经营建议都经得起原始明细倒查。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step verify">
+            <div class="step-tag">05 核实与承接<span>VERIFICATION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>投入与结果核实：</strong>完全依托自有 Python + SQL 与现有数据底座自研落地，<strong>零外部采购费用</strong>。凭证工时由 <span class="num-teal">18 人天压缩至 1 人 1 天</span>（其他财务按提示复核人均 &lt;1 小时），内部往来勾稽由 <span class="num-teal">1–2 天压缩至 1 小时</span>，报表出具提效 40%；三大专题报告与经营看板均完整交付业务端与管理层。</li>
+                <li><strong>无头衔推进与交接承接：</strong>带 0 人但通过标准化异常清单与操作指引让全核算团队按同一标准稳定协作；离职前完整交付脚本与运维文档，保障后续人员可独立运行与维护。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== CASE 4 ==================== -->
+    <article class="case" id="case-4" data-roles="all mgr">
+      <div class="case-head">
+        <div class="case-kicker">
+          <span class="case-num">CASE 04 · 财务经理全盘统筹（0→1 体系 + 团队建设）</span>
+          <div>
+            <span class="badge b-navy">全面预算 0→1</span>
+            <span class="badge b-navy">ISO9001 零修改</span>
+            <span class="badge b-gold">SKU 精简降存货</span>
+            <span class="badge b-teal">合规税筹与带队</span>
+          </div>
+        </div>
+        <h3 class="case-title">成长型新能源科技企业：0→1 全面预算、内控合规、存货降本与梯队建设</h3>
+        <div class="case-meta">
+          <span><b>脱敏主体：</b>某新能源科技企业（户用光伏销售 + 安装 + 核心部件委外加工，非自建工厂）</span>
+          <span><b>本人角色：</b>财务经理（近 6 年深耕，带 3 人团队：会计 / 出纳 / 仓管）</span>
+        </div>
+        <div class="case-proof">证明价值：从 0 到 1 搭建制度、预算、内控、核算系统、合规研发归集与 3 人梯队，稳健护航公司营收在 1 年内完成 500 万 → 5000 万十倍跃升。</div>
+      </div>
+      <div class="case-body">
+        <div class="mini-cards four" style="margin-bottom:20px">
+          <div class="mcard">
+            <div class="mv">500万 → 5000万</div>
+            <div class="ml">体系护航 1 年十倍跃升</div>
+            <div class="md">全面预算 0→1 + 用友 T3 上线 + 采购/施工/收款流程<strong>零修改通过 ISO9001</strong>；配合取得银行授信 <strong>3000 万元</strong>（此前为 0）。</div>
+          </div>
+          <div class="mcard">
+            <div class="mv teal">85 天 → 42 天</div>
+            <div class="ml">存货周转天数压缩一半</div>
+            <div class="md">全线存货（含在途与呆滞存货口径）：推动核心料号 SKU 精简 + 老旧库存清理，显著释放库存占款。</div>
+          </div>
+          <div class="mcard">
+            <div class="mv gold">单台 −20%</div>
+            <div class="ml">委外加工 800 台核价降本</div>
+            <div class="md">委托方财务视角拆解我方供料委外加工成本（首批 200 + 后续 600 台），末批较首批单台成本下降约 20%。</div>
+          </div>
+          <div class="mcard">
+            <div class="mv teal">65 万+ · −18%</div>
+            <div class="ml">合规税筹与研发奖补</div>
+            <div class="md">主导高新认证与研发合规归集获补贴 65 万+；账务规范后测算口径税负相对降 18%（规范后实际 3%–4%）。</div>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-tag">01 目标<span>TARGET</span></div>
+            <div class="step-content">
+              <p>入职时公司处于营收 500 万向 5000 万爆发前夜，但面临四大断层：无全面预算与分级授权、3 人团队各管一段无人能独立出表、多品牌物料积压导致存货周转长达 85 天、历史账务口径杂乱且银行授信为 0。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">02 关键判断<span>DIAGNOSIS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>扩张期风控必须跑在规模前面：</strong>没有制度、预算与现金测算，营收涨十倍极易资金断裂或费用失控。</li>
+                <li><strong>库存积压本质在 SKU 失控而非仓库管理：</strong>拆解订单后识别出客户真正个性化集中在钢结构，而非逆变器与组件——收敛核心料号才能治本。</li>
+                <li><strong>合规是税筹与融资的唯一前提：</strong>严格按会计准则统一账务、按“立项—工时—领料—辅助账”规范研发归集，才能既拿足政策红利又拿得下银行授信。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">03 本人动作<span>ACTIONS</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>全面预算与内控落地：</strong>0→1 制定预算制度、模板与分级授权审批，覆盖收入/成本/费用/资金四维年度预算并分解至部门与项目部，配月度差异预警与滚动预测；重塑采购/施工/收款流程并主导用友 T3 核算系统上线。</li>
+                <li><strong>库存收敛与委外核价：</strong>推动逆变器收敛至单一品牌少数型号、组件收敛至两款主力型号并清理老旧呆滞；对<strong>逆变器委外加工（我方供电容/电感/风扇，受托方加工装配，累计 800 台）</strong>从委托方视角拆解出厂价、加工费、供料损耗与批量阶梯成本，辅助采购谈判与结算对账。</li>
+                <li><strong>合规税筹与融资支撑：</strong>按准则统一核算（增设项目分摊标签与无票支出明细科目承接管理统计）；主导高新认证与研发费用合规归集；提交规范报表与资金测算配合完成银行授信落地。</li>
+                <li><strong>四步法带队：</strong>对 3 人团队实施「定标准 → 配工具 → 拆责任 → 给台阶」+「我做你看 → 你做我看 → 你做我查」三段带教，按交付物分工。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-tag">04 纠偏与风控<span>CORRECTION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>预算虚报纠偏：</strong>对部门“多报预算留余量”倾向，改按业务动因核定上限，预实差异拆为量差/价差/结构差/时间差，只考核可控项，区分预测偏差与管理失控。</li>
+                <li><strong>税务合规死线：</strong>坚决不碰虚开与违规转移利润；所有研发费用均有立项、工时与领料留痕，无票支出单设明细如实纳税，守住企业长期合规底线。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="step verify">
+            <div class="step-tag">05 核实与承接<span>VERIFICATION</span></div>
+            <div class="step-content">
+              <ul>
+                <li><strong>结果逐项核实：</strong>主体流程<strong>零修改通过 ISO9001</strong>；存货周转天数 <span class="num-teal">85 天 → 42 天</span>（含在途与呆滞）；委外加工 800 台末批较首批单台成本降约 <span class="num-teal">20%</span>（明确为批次间成本降幅，不混同利润率）；高新与财政补贴累计 <span class="num-teal">65 万元+</span>（官网可查）；测算口径税负率相对降 <span class="num-teal">18%</span>（规范后实际 3%–4%）；配合获授信 <span class="num-teal">3000 万元</span>；稳健支撑营收 1 年内 500 万→5000 万。</li>
+                <li><strong>接手与持续性：</strong>3 人团队由“无人能独立出表”培养出能<strong>独立编制单体及合并报表</strong>的骨干；制度、预算模板与岗位指引全部沉淀留档，离开个人照常运转。</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== BONUS CARD ==================== -->
+    <section id="bonus" data-roles="all mgr">
+      <div class="sec-title">
+        <h2>三、扩展能力补证卡｜集团复杂合并与投前风险穿透</h2>
+        <span>脱敏主体：某大型资产管理集团（30 家母子公司，合并总资产超 9 亿）｜财务主管（带 2 名会计）</span>
+      </div>
+      <div class="bonus-grid">
+        <div class="bonus-card">
+          <h3>30 家母子公司合并报表提速</h3>
+          <div class="bmeta">合并周期：接近 1 个月 → 常态 1 周、最快 3 天 ｜ 配合支撑融资 1.8 亿元</div>
+          <p>针对 30 家母子公司科目口径不统一、内部往来抵销耗时近 1 个月的痛点，对标上市公司标准统一全集团会计政策、报表模板、内部往来差异原因库与倒排结账日历，形成标准化合并手册并带教 2 名会计协同执行。稳定实现常态 1 周、最快 3 天出具 9 亿+ 合并报表，同步按期输出覆盖 30 家主体的 ROI 与偿债能力分析报表，配合完成重大并购相关 <strong>1.8 亿元融资</strong>的报表与合同资料支撑。</p>
+        </div>
+        <div class="bonus-card">
+          <h3>投前尽调流水穿透排雷 3,000 万隐性负债</h3>
+          <div class="bmeta">风险识别：穿透资金流水揭穿「名租实融」｜ 规避重大投资踩雷</div>
+          <p>协同业务团队对 3 个核心债务人开展投前尽调，不轻信账面报表，直接穿透银行资金流水，发现对方日常频繁对外支付一笔大额“租金”。进一步交叉核验工商登记、涉诉信息与对外担保后，坐实其<strong>「名租实融」（实质为融资租赁）</strong>本质，精准识别出涉及其他公司本金类收入的 <strong>3,000 万元隐性负债</strong>，独立出具尽调报告交付投决会用于估值修正与风险拦截，成功规避重大损失。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LIVE DEMOS ==================== -->
+    <section>
+      <div class="sec-title">
+        <h2>四、在线可交互脱敏作品与简历入口</h2>
+        <span>均支持手机端与电脑端实时交互下钻核验</span>
+      </div>
+      <div class="works-grid">
+        <div class="work-card">
+          <div>
+            <h4>多平台食品电商盈利分析看板</h4>
+            <p>9 个平台 / 812 个商品 / 6.3 万行全量 SKU-日级明细（702 天日报 + 24 个月月报）；支持净利润归因瀑布、推广 ROI 预警、补单占比及单品盈亏穿透。</p>
+          </div>
+          <a href="https://jinlaba.github.io/Baotao-Profit-Demo/" target="_blank">https://jinlaba.github.io/Baotao-Profit-Demo/ ↗</a>
+        </div>
+        <div class="work-card">
+          <div>
+            <h4>连锁房产租赁经营分析看板</h4>
+            <p>7,381+ 条在管房源 / 16 类明细脱敏数据；支持房源结构透视、空置率与租金关联分析、分区域/分类型经营指标实时下钻至单套。</p>
+          </div>
+          <a href="https://jinlaba.github.io/dingding-house-demo/" target="_blank">https://jinlaba.github.io/dingding-house-demo/ ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      胡天祥 · 财务管理与业财融合精选案例合集（脱敏版）｜ 更新于 2026-12<br>
+      数据真实、边界清晰、严守保密与合规底线 ｜ 联系方式：15674857125 ｜ 894102027@qq.com
+    </footer>
+  </main>
+</div>
+
+<script>
+function setFilter(role, btn){
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.case').forEach(el => {
+    const roles = (el.getAttribute('data-roles') || '').split(' ');
+    if(role === 'all' || roles.includes(role)){
+      el.classList.remove('dimmed');
+    } else {
+      el.classList.add('dimmed');
+    }
+  });
+  const bonus = document.getElementById('bonus');
+  if(bonus){
+    bonus.style.display = (role === 'bp') ? 'none' : 'block';
+  }
+}
+function jumpTo(id){
+  // Ensure target is visible
+  const target = document.getElementById(id);
+  if(!target) return;
+  if(target.classList.contains('dimmed') || target.style.display === 'none'){
+    const allBtn = document.querySelector('.tab[data-filter="all"]');
+    if(allBtn) setFilter('all', allBtn);
+  }
+  target.scrollIntoView({behavior:'smooth', block:'start'});
+}
+</script>
+</body>
+</html>
